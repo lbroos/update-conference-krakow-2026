@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.3"/>
+
+        <PackageReference Include="Aspire.Azure.Data.Tables" Version="13.2.4" />
+        <PackageReference Include="Aspire.Azure.Storage.Blobs" Version="13.2.4" />
+
+        <PackageReference Include="Microsoft.AspNetCore.SignalR.StackExchangeRedis" Version="10.0.3" />
+        <PackageReference Include="Microsoft.Azure.SignalR" Version="1.30.2" />
+
+        <PackageReference Include="Microsoft.Orleans.Clustering.AzureStorage" Version="10.1.0" />
+        <PackageReference Include="Microsoft.Orleans.Hosting.Kubernetes" Version="10.1.0" />
+        <PackageReference Include="Microsoft.Orleans.Persistence.AzureStorage" Version="10.1.0" />
+        <PackageReference Include="Microsoft.Orleans.Server" Version="10.1.0" />
+        <PackageReference Include="Microsoft.Orleans.Streaming" Version="10.1.0" />
+
+        <!-- Built-in Orleans dashboard (live cluster/grain monitoring) - new in Orleans 10 -->
+        <PackageReference Include="Microsoft.Orleans.Dashboard" Version="10.1.0" />
+        <PackageReference Include="Microsoft.Orleans.Dashboard.Abstractions" Version="10.1.0" />
+
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\TicketRush.Abstractions\TicketRush.Abstractions.csproj" />
+      <ProjectReference Include="..\TicketRush.Grains\TicketRush.Grains.csproj" />
+      <ProjectReference Include="..\TicketRush.ServiceDefaults\TicketRush.ServiceDefaults.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Using Include="TicketRush.Abstractions" />
+    </ItemGroup>
+
+</Project>

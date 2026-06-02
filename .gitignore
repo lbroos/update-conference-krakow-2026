@@ -427,3 +427,6 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+TicketRush.NET10/.DS_Store
+TicketRush.NET10/Simulations/.DS_Store
+.DS_Store

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <RootNamespace>Grains</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Orleans.Runtime" Version="10.1.0" />
+        <PackageReference Include="Microsoft.Orleans.Sdk" Version="10.1.0" />
+        <PackageReference Include="Microsoft.Orleans.Streaming" Version="10.1.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\TicketRush.Abstractions\TicketRush.Abstractions.csproj" />
+    </ItemGroup>
+
+</Project>

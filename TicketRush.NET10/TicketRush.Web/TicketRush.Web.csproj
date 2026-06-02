@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Azure.Data.Tables" Version="13.2.4" />
+    <PackageReference Include="Aspire.Azure.Storage.Blobs" Version="13.2.4" />
+
+    <PackageReference Include="Microsoft.Orleans.Clustering.AzureStorage" Version="10.1.0" />
+    <PackageReference Include="Microsoft.Orleans.Client" Version="10.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TicketRush.Abstractions\TicketRush.Abstractions.csproj" />
+    <ProjectReference Include="..\TicketRush.Grains\TicketRush.Grains.csproj" />
+    <ProjectReference Include="..\TicketRush.ServiceDefaults\TicketRush.ServiceDefaults.csproj" />
+  </ItemGroup>
+
+</Project>
